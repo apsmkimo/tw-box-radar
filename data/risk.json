@@ -1,11 +1,11 @@
 {
  "asOf": "20261224",
- "fetchedAt": "2026-12-24T15:49:42Z",
+ "fetchedAt": "2026-12-24T17:24:54Z",
  "sources": {
   "twseNotice": "ok",
   "twsePunish": "ok",
   "tpexNotice": "ok",
-  "tpexPunish": "ok"
+  "tpexPunish": "stale"
  },
  "notice": [
   "2033",
