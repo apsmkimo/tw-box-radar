@@ -1,11 +1,11 @@
 {
  "asOf": "20261224",
- "fetchedAt": "2026-12-24T17:24:54Z",
+ "fetchedAt": "2026-12-25T15:54:22Z",
  "sources": {
   "twseNotice": "ok",
   "twsePunish": "ok",
   "tpexNotice": "ok",
-  "tpexPunish": "stale"
+  "tpexPunish": "ok"
  },
  "notice": [
   "2033",
@@ -49,11 +49,6 @@
   "9103"
  ],
  "punish": {
-  "1795": {
-   "start": 20261218,
-   "end": 20261224,
-   "measure": "第一次處置"
-  },
   "3259": {
    "start": 20261224,
    "end": 20261231,
